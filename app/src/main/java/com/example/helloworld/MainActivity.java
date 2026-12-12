@@ -1,6 +1,8 @@
 package com.example.helloworld;
 
 import android.os.Bundle;
+import android.widget.Button;
+import android.widget.TextView;
 
 import androidx.appcompat.app.AppCompatActivity;
 import androidx.core.graphics.Insets;
@@ -19,6 +21,13 @@ public class MainActivity extends AppCompatActivity {
             Insets systemBars = insets.getInsets(WindowInsetsCompat.Type.systemBars());
             v.setPadding(systemBars.left, systemBars.top, systemBars.right, systemBars.bottom);
             return insets;
+        });
+
+        TextView greeting = findViewById(R.id.greeting);
+        Button changeTextButton = findViewById(R.id.change_text_button);
+        changeTextButton.setOnClickListener(v -> {
+            boolean showingWorld = getString(R.string.hello_world).contentEquals(greeting.getText());
+            greeting.setText(showingWorld ? R.string.hello_android : R.string.hello_world);
         });
     }
 }
