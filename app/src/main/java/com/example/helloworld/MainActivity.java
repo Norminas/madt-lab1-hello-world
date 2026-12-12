@@ -15,7 +15,6 @@ import com.google.android.material.color.MaterialColors;
 
 public class MainActivity extends AppCompatActivity {
 
-    //Code for revert
     private static final String KEY_ACCENT_ENABLED = "accent_enabled";
     private static final String KEY_BACKGROUND_TINTED = "background_tinted";
     private TextView greeting;
